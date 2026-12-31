@@ -1,0 +1,14 @@
+.dart_tool/
+build/
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.DS_Store
+.env
+.env.example
+deploy/.env
+backend/.venv/
+backend/storage/
+__pycache__/
+sauvegardes/
+deploy/secrets/
